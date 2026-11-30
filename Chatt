@@ -1,0 +1,22 @@
+export default async function handler(req, res) {
+  if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
+  const apiKey = process.env.OPENAI_API_KEY;
+  if (!apiKey) return res.status(500).json({ error: 'لم يتم إعداد OPENAI_API_KEY في إعدادات الاستضافة.' });
+  let message = req.body?.message;
+  if (typeof message !== 'string' || !message.trim()) return res.status(400).json({ error: 'اكتب رسالة أولًا.' });
+  message = message.trim().slice(0, 4000);
+  const instructions = `أنت المدير الذكي لمشروع طريقك نحو الحرية المالية DXN. ساعد المستخدم في التسويق الأخلاقي، كتابة المحتوى، خدمة العملاء، الاستقطاب، إعداد الحملات، والأفكار المرئية. أجب بالعربية وبشكل عملي ومنظم. لا تدّع أن منتجات DXN تعالج أو تشفي الأمراض، ولا تضمن أرباحًا أو نتائج مالية. جهّز نصوصًا وخططًا ومسودات فقط؛ لا تدّع تنفيذ نشر أو إرسال أو اتصال خارجي.`;
+  try {
+    const upstream = await fetch('https://api.openai.com/v1/responses', {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: 'gpt-5.5', instructions, input: message, max_output_tokens: 1200 })
+    });
+    const data = await upstream.json();
+    if (!upstream.ok) return res.status(upstream.status).json({ error: data?.error?.message || 'خطأ من مزود الذكاء الاصطناعي' });
+    const reply = data.output_text || (data.output || []).flatMap(x => x.content || []).map(c => c.text || '').join('\n').trim();
+    return res.status(200).json({ reply });
+  } catch (e) {
+    return res.status(500).json({ error: 'تعذر الوصول إلى خدمة الذكاء الاصطناعي. حاول لاحقًا.' });
+  }
+}
