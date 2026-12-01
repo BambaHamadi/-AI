@@ -24,7 +24,7 @@ textarea{width:100%;min-height:64px;border:1px solid var(--bd);background:var(--
 .ag{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:8px 4px;text-align:center;font-size:12px;cursor:pointer}
 .ag .av{font-size:26px}.ag small{display:block;color:var(--mut)}
 .ag.work{border-color:var(--ac2);box-shadow:0 0 0 2px #f5a62344}
-.ag.done{border-color:var(--ac)}.ag{position:relative}@keyframes bob{50%{transform:translateY(-6px)}}.ag.work .av{animation:bob .5s infinite}.ag.off{opacity:.35}.pw{position:absolute;top:2px;left:4px;font-size:11px;color:var(--mut)}.mg{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.mi{position:relative;width:84px;height:84px;border-radius:10px;overflow:hidden;background:var(--bg)}.mi img,.mi video{width:100%;height:100%;object-fit:cover}.mi b{position:absolute;top:2px;right:2px;background:#000a;color:#fff;border-radius:50%;width:20px;height:20px;text-align:center;font-size:12px;cursor:pointer}.pr{display:flex;gap:6px;flex-wrap:wrap}.pr a{text-decoration:none;display:inline-block}select,input[type=datetime-local]{padding:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:8px;font:inherit;margin:2px}
+.ag.done{border-color:var(--ac)}.ag{position:relative}@keyframes bob{50%{transform:translateY(-6px)}}.ag.work .av{animation:bob .5s infinite}.ag.off{opacity:.35}.pw{position:absolute;top:3px;left:5px;font-size:15px}.mg{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.mi{position:relative;width:84px;height:84px;border-radius:10px;overflow:hidden;background:var(--bg)}.mi img,.mi video{width:100%;height:100%;object-fit:cover}.mi b{position:absolute;top:2px;right:2px;background:#000a;color:#fff;border-radius:50%;width:20px;height:20px;text-align:center;font-size:12px;cursor:pointer}.pr{display:flex;gap:6px;flex-wrap:wrap}.pr a{text-decoration:none;display:inline-block}.fi{width:100%;margin-top:8px;padding:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;font:inherit}select,input[type=datetime-local]{padding:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:8px;font:inherit;margin:2px}
 .bar{height:5px;background:var(--bd);border-radius:5px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac)}
 .log{max-height:170px;overflow:auto;font-size:13px}.log div{padding:3px 0;border-bottom:1px dashed var(--bd)}
 .tbl{position:relative;width:260px;height:260px;margin:10px auto}
@@ -46,7 +46,7 @@ ul{padding-inline-start:20px;margin:4px 0}
   <h2>📝 أعطِ الـCEO مهمة</h2>
   <textarea id="task" placeholder="مثال: أطلق حملة لمنتج DXN هذا الأسبوع"></textarea>
   <div id="chips"></div>
-  <div style="margin-top:8px"><button class="btn" id="go">أرسل للـCEO</button> <button class="btn" id="st" style="background:#d64545">إيقاف</button> <span style="font-size:12px;color:var(--mut)">⏻ على كل وكيل لتشغيله/إيقافه</span></div>
+  <div style="margin-top:8px"><button class="btn" id="go">أرسل للـCEO</button> <button class="btn" id="st" style="background:#d64545">إيقاف</button> <div style="font-size:12px;color:var(--mut);margin-top:8px">اضغط 🔌 على أي وكيل لتشغيله أو إيقافه</div></div>
  </div>
  <div class="card">
   <div class="ceo"><div class="ag" id="ceo" style="width:130px"><div class="av">👔</div>CEO<small id="ceos">جاهز</small></div></div>
@@ -68,6 +68,16 @@ ul{padding-inline-start:20px;margin:4px 0}
  <div class="card"><h2>✅ مهام اليوم</h2><ul id="tl"><li style="color:var(--mut)">لا توجد مهام بعد.</li></ul></div>
 </div>
 
+<div id="p-post" style="display:none"><div class="card"><h2>🎨 صانع بوسترات الحالات</h2>
+<input type="file" id="pf" accept="image/*" multiple>
+<input id="ph" class="fi" placeholder="العنوان (اتركه فارغاً لعناوين جذابة تلقائية)">
+<input id="pn" class="fi" value="+22248436080" placeholder="رقم واتساب">
+<select id="pt"><option value="0">أخضر</option><option value="1">ذهبي</option><option value="2">أزرق داكن</option></select>
+<button class="btn" id="pb">اصنع البوسترات</button>
+<div style="font-size:12px;color:var(--mut);margin-top:6px">اختر صور المنتجات من هاتفك، ثم «مشاركة» واختر واتساب ← حالتي.</div></div><div id="pgal"></div></div>
+<div id="p-plan" style="display:none"><div class="card"><h2>🗓️ خطة النشر الأسبوعية</h2><div id="pln"></div></div>
+<div class="card"><h2>🔗 أدوات الجدولة المجانية</h2><div class="pr"><a class="btn" target="_blank" rel="noopener" href="https://business.facebook.com/latest/">Meta Business Suite</a><a class="btn" target="_blank" rel="noopener" href="https://www.tiktok.com/tiktokstudio/upload">TikTok Studio</a></div>
+<div style="font-size:12px;color:var(--mut);margin-top:6px">جدول فيسبوك وتيك توك من هناك ثم علّم ✅ هنا. للإعلان: اختر أفضل منشور واضغط «تعزيز» في Meta Business Suite.</div></div></div>
 <div id="p-pub" style="display:none"><div class="card"><h2>🖼️ الصور والفيديوهات</h2><input type="file" id="mf" accept="image/*,video/*" multiple><div class="mg" id="mg"></div></div><div class="card"><h2>✍️ نص المنشور</h2><textarea id="cap" placeholder="يظهر هنا نص الفريق بعد كل مهمة، أو اكتب نصك"></textarea><h2 style="margin-top:10px">📤 انشر على</h2><div class="pr"><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/">💬 واتساب</a><a class="btn" id="fb" target="_blank" rel="noopener" href="https://www.facebook.com/">📘 فيسبوك</a><a class="btn" id="tk" target="_blank" rel="noopener" href="https://www.tiktok.com/upload">🎵 تيك توك</a></div><div id="pm" style="font-size:12px;color:var(--mut);margin-top:6px">واتساب يفتح والنص جاهز. فيسبوك وتيك توك: ننسخ النص، ثم الصقه وأرفق الصور والفيديو من جهازك.</div></div><div class="card"><h2>🗓️ جدول النشر</h2><select id="ps"><option>واتساب</option><option>فيسبوك</option><option>تيك توك</option></select><input type="datetime-local" id="pd"> <button class="btn" id="pa">أضف</button><ul id="pq"></ul></div></div>
 <div id="p-grow" style="display:none">
  <div class="card"><h2>📈 تطوير الفريق</h2><div id="lvs"></div></div>
@@ -93,10 +103,10 @@ var A=[
 ["🔍","المراجع","الجودة",function(t){return "مراجعة: لا مبالغة في الادعاءات الصحية، النص واضح ومناسب."}],
 ["📈","محلل الأداء","الجودة",function(t){return "مؤشرات المتابعة: مشاهدات، رسائل واتساب، نسبة التحويل."}]];
 var XP=A.map(function(){return 20}),res={},tasks=[],$=function(i){return document.getElementById(i)};
-var tabs=[["office","🏢 المكتب"],["meet","🪑 الاجتماع"],["tasks","✅ المهام"],["pub","📤 النشر"],["grow","📈 التطوير"]];
+var tabs=[["office","🏢 المكتب"],["meet","🪑 الاجتماع"],["tasks","✅ المهام"],["post","🎨 البوسترات"],["plan","🗓️ الخطة"],["pub","📤 النشر"],["grow","📈 التطوير"]];
 tabs.forEach(function(t,i){var b=document.createElement("button");b.textContent=t[1];if(!i)b.className="on";b.onclick=function(){tabs.forEach(function(x,j){$("p-"+x[0]).style.display=x[0]==t[0]?"":"none";$("tabs").children[j].className=x[0]==t[0]?"on":""});if(t[0]=="grow")lv()};$("tabs").appendChild(b)});
 ["أطلق حملة لمنتج DXN هذا الأسبوع","اكتب ٥ منشورات عن فوائد الأعشاب","جهّز ردود جاهزة للعملاء"].forEach(function(s){var c=document.createElement("span");c.className="chip";c.textContent=s;c.onclick=function(){$("task").value=s};$("chips").appendChild(c)});
-A.forEach(function(a,i){var d=document.createElement("div");d.className="ag";d.id="a"+i;d.innerHTML='<div class="av">'+a[0]+'</div>'+a[1]+'<small>'+a[2]+'</small><div class="bar"><i></i></div><span class="pw">⏻</span>';d.querySelector(".pw").onclick=function(e){e.stopPropagation();off[i]=!off[i];d.className="ag"+(off[i]?" off":"")};d.onclick=function(){show(i)};$("grid").appendChild(d)});
+A.forEach(function(a,i){var d=document.createElement("div");d.className="ag";d.id="a"+i;d.innerHTML='<div class="av">'+a[0]+'</div>'+a[1]+'<small>'+a[2]+'</small><div class="bar"><i></i></div><span class="pw">🔌</span>';d.querySelector(".pw").onclick=function(e){e.stopPropagation();off[i]=!off[i];d.className="ag"+(off[i]?" off":"")};d.onclick=function(){show(i)};$("grid").appendChild(d)});
 function log(m){var d=document.createElement("div");d.textContent=m;$("log").prepend(d)}
 function show(i){var t=res[i];if(!t)return;$("outc").style.display="";$("outt").textContent=A[i][0]+" "+A[i][1];$("outx").textContent=t}
 var busy=false,stop=false,off={};$("st").onclick=function(){if(busy){stop=true;busy=false;$("ceos").textContent="متوقف";log("⛔ تم إيقاف المهمة")}};
@@ -132,6 +142,19 @@ $("fb").onclick=cpy;$("tk").onclick=cpy;
 $("pa").onclick=function(){Q.push({p:$("ps").value,d:$("pd").value,x:$("cap").value.slice(0,40),k:false});rq()};
 function rq(){$("pq").innerHTML=Q.map(function(q,i){return '<li><input type="checkbox" data-i="'+i+'"'+(q.k?' checked':'')+'> '+q.p+' — '+(q.d||'بدون موعد').replace('T',' ')+' — '+q.x.replace(/</g,'&lt;')+(q.k?' ✅':'')+'</li>'}).join("")}
 $("pq").onchange=function(e){Q[+e.target.getAttribute("data-i")].k=e.target.checked;rq()};
+var PI=[],HL=["اكتشف الفرق من أول استعمال","صحتك أغلى ما تملك","طبيعي وبثقة عالمية","جرّبه اليوم","عرض اليوم — الكمية محدودة","اطلب الآن واستلم بسرعة"],TP=[["#0e9f6e","#064e3b","#fff"],["#f5a623","#7a4a00","#fff"],["#1e3a8a","#0b1020","#fff"]];
+$("pf").onchange=function(e){PI=[];var fs=Array.prototype.slice.call(e.target.files),n=0;fs.forEach(function(f,k){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){PI[k]=im;if(++n==fs.length)$("pb").textContent="اصنع "+fs.length+" بوستر"};im.src=r.result};r.readAsDataURL(f)})};
+function wrap(c,t,x,y,w,lh){var ws=t.split(" "),l="";ws.forEach(function(s){var z=l?l+" "+s:s;if(c.measureText(z).width>w&&l){c.fillText(l,x,y);l=s;y+=lh}else l=z});c.fillText(l,x,y)}
+function mk(im,txt,ti,num){var W=720,H=1280,c=document.createElement("canvas");c.width=W;c.height=H;var x=c.getContext("2d"),p=TP[ti],g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,p[0]);g.addColorStop(1,p[1]);x.fillStyle=g;x.fillRect(0,0,W,H);
+var bx=50,by=190,bw=620,bh=700,s=Math.max(bw/im.width,bh/im.height),dw=im.width*s,dh=im.height*s;
+x.save();x.beginPath();if(x.roundRect)x.roundRect(bx,by,bw,bh,36);else x.rect(bx,by,bw,bh);x.clip();x.drawImage(im,bx+(bw-dw)/2,by+(bh-dh)/2,dw,dh);x.restore();
+x.direction="rtl";x.textAlign="center";x.fillStyle=p[2];x.font="bold 46px Tahoma,Arial,sans-serif";wrap(x,txt,W/2,100,620,58);
+x.font="bold 40px Tahoma,Arial,sans-serif";x.fillText("🌿 DXN — منتجات طبيعية",W/2,985);
+x.fillStyle="#fff";x.beginPath();if(x.roundRect)x.roundRect(90,1040,540,90,45);else x.rect(90,1040,540,90);x.fill();x.fillStyle=p[1];x.font="bold 32px Tahoma,Arial,sans-serif";x.fillText("اطلب الآن 💬 "+num,W/2,1098);return c}
+$("pb").onclick=function(){var g=$("pgal");g.innerHTML="";PI.forEach(function(im,i){if(!im)return;var h=$("ph").value.trim()||HL[i%HL.length],c=mk(im,h,+$("pt").value,$("pn").value);c.style.cssText="width:100%;border-radius:12px";var d=document.createElement("div");d.className="card";d.appendChild(c);var b=document.createElement("button");b.className="btn";b.style.marginTop="8px";b.textContent="📤 مشاركة / حفظ";b.onclick=function(){c.toBlob(function(bl){var f=new File([bl],"dxn-status-"+(i+1)+".png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:h}).catch(function(){})}else{var a=document.createElement("a");a.href=URL.createObjectURL(bl);a.download=f.name;a.click()}})};d.appendChild(b);g.appendChild(d)})};
+var D=["السبت","الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة"],TH=["منتج اليوم","تجربة عميل","فائدة صحية","عرض خاص","سؤال وجواب","وراء الكواليس","انضم للفريق"],PK={},PR=[["💬 حالة واتساب","٩ ص + ٨ م","صورة بوستر"],["📘 فيسبوك","٧ م","فيديو قصير أو صورة"],["🎵 تيك توك","٨ م","فيديو ١٥-٣٠ ثانية"]];
+function rp(){$("pln").innerHTML=D.map(function(d,i){return '<div style="margin-bottom:10px"><b>'+d+' — '+TH[i]+'</b>'+PR.map(function(r,j){var k=i+"-"+j;return '<div><input type="checkbox" data-k="'+k+'"'+(PK[k]?' checked':'')+'> '+r[0]+' — '+r[1]+' — '+r[2]+(PK[k]?' ✅':'')+'</div>'}).join("")+'</div>'}).join("")}
+$("pln").onchange=function(e){PK[e.target.getAttribute("data-k")]=e.target.checked;rp()};rp();
 function lv(){$("lvs").innerHTML=A.map(function(a,i){var l=Math.floor(XP[i]/30)+1;return '<div class="lv"><span style="width:110px">'+a[0]+" "+a[1]+'</span><div class="bar"><i style="width:'+Math.min(100,XP[i]%30/30*100)+'%"></i></div><span>م'+l+'</span></div>'}).join("")}
 lv();
 </script>
