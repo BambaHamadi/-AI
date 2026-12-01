@@ -3,160 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>فريقك ١٥ وكيل ذكاء اصطناعي</title>
+<title>فريقك | 15 وكيل ذكاء اصطناعي</title>
 <style>
-:root{--bg:#f4f6fb;--card:#fff;--tx:#14213d;--mut:#667;--ac:#0e9f6e;--ac2:#f5a623;--bd:#dde3ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--card:#141b30;--tx:#eaf0ff;--mut:#93a0c0;--bd:#26304d}}
-:root[data-theme="dark"]{--bg:#0b1020;--card:#141b30;--tx:#eaf0ff;--mut:#93a0c0;--bd:#26304d}
-*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.6}
-.w{max-width:760px;margin:auto;padding:14px}
-h1{font-size:20px;margin:6px 0}h2{font-size:15px;margin:0 0 8px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin-bottom:12px}
-.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
-.tabs button{flex:1;white-space:nowrap;padding:9px 12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;font:inherit;cursor:pointer}
-.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
-textarea{width:100%;min-height:64px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;padding:10px;font:inherit}
-.btn{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer}
-.chip{display:inline-block;margin:4px 0 0 4px;padding:5px 10px;border:1px solid var(--bd);border-radius:20px;font-size:12px;cursor:pointer;background:var(--bg)}
-.ceo{display:flex;justify-content:center;margin-bottom:10px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.ag{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:8px 4px;text-align:center;font-size:12px;cursor:pointer}
-.ag .av{font-size:26px}.ag small{display:block;color:var(--mut)}
-.ag.work{border-color:var(--ac2);box-shadow:0 0 0 2px #f5a62344}
-.ag.done{border-color:var(--ac)}.ag{position:relative}@keyframes bob{50%{transform:translateY(-6px)}}.ag.work .av{animation:bob .5s infinite}.ag.off{opacity:.35}.pw{position:absolute;top:3px;left:5px;font-size:15px}.mg{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.mi{position:relative;width:84px;height:84px;border-radius:10px;overflow:hidden;background:var(--bg)}.mi img,.mi video{width:100%;height:100%;object-fit:cover}.mi b{position:absolute;top:2px;right:2px;background:#000a;color:#fff;border-radius:50%;width:20px;height:20px;text-align:center;font-size:12px;cursor:pointer}.pr{display:flex;gap:6px;flex-wrap:wrap}.pr a{text-decoration:none;display:inline-block}.fi{width:100%;margin-top:8px;padding:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;font:inherit}select,input[type=datetime-local]{padding:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:8px;font:inherit;margin:2px}
-.bar{height:5px;background:var(--bd);border-radius:5px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac)}
-.log{max-height:170px;overflow:auto;font-size:13px}.log div{padding:3px 0;border-bottom:1px dashed var(--bd)}
-.tbl{position:relative;width:260px;height:260px;margin:10px auto}
-.tbl .t{position:absolute;inset:70px;background:#8b5a2b;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;text-align:center;padding:8px}
-.tbl .s{position:absolute;font-size:22px;transform:translate(-50%,-50%)}
-.out{white-space:pre-wrap;font-size:13px;background:var(--bg);border-radius:10px;padding:10px;margin-top:8px}
-.lv{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px}.lv .bar{flex:1;height:8px;margin:0}
-ul{padding-inline-start:20px;margin:4px 0}
+:root{--bg:#081126;--card:#101d36;--card2:#142441;--tx:#f1f5ff;--mut:#a8b5cf;--bd:#273a5d;--gold:#e8b84c;--green:#22b889;--blue:#477de0;--radius:18px}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 10% 0%,#172e56 0,transparent 42%),var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.65}
+button,input,textarea,select{font:inherit}
+.wrap{max-width:1100px;margin:auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 20px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,var(--gold),#8e5b18);font-size:25px;box-shadow:0 8px 25px #e8b84c22}
+.brand h1{font-size:19px;margin:0}.brand small{color:var(--mut)}
+.header-actions{display:flex;gap:8px}
+.btn{border:1px solid var(--bd);border-radius:12px;background:var(--card2);color:var(--tx);padding:10px 14px;cursor:pointer;transition:.18s}
+.btn:hover{transform:translateY(-1px);border-color:var(--gold)}
+.btn.primary{background:linear-gradient(135deg,#159a72,#0d6f53);border:0;color:white}
+.btn.gold{background:linear-gradient(135deg,#edc45b,#a87321);border:0;color:#101827}
+.btn.danger{background:#a93642;border:0}
+.hero{position:relative;overflow:hidden;border:1px solid #3c527a;border-radius:24px;padding:26px;background:linear-gradient(115deg,#142c50,#0b1730 65%,#213b64);margin-bottom:16px}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#e8b84c22,transparent 68%);left:-90px;top:-100px}
+.hero h2{font-size:clamp(24px,5vw,40px);margin:0 0 8px;max-width:650px}
+.hero p{margin:0;color:#c8d5eb;max-width:620px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.stat{border:1px solid #425b82;background:#07132655;border-radius:13px;padding:10px 14px;min-width:115px}
+.stat b{display:block;font-size:20px;color:var(--gold)}
+.stat span{font-size:12px;color:#c5d2e8}
+.nav{display:flex;gap:7px;overflow:auto;padding:2px 0 12px;margin-bottom:8px}
+.nav button{white-space:nowrap;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 13px;color:var(--tx);cursor:pointer}
+.nav button.active{background:var(--green);border-color:var(--green);color:#fff}
+.page{display:none}.page.active{display:block}
+.card{background:linear-gradient(145deg,var(--card),#0d1830);border:1px solid var(--bd);border-radius:var(--radius);padding:16px;margin-bottom:14px;box-shadow:0 8px 28px #0001}
+.card h2{font-size:17px;margin:0 0 12px}
+.sub{color:var(--mut);font-size:13px}
+textarea,input[type=text],input[type=tel],input[type=datetime-local],select{width:100%;border:1px solid var(--bd);border-radius:12px;background:#09142a;color:var(--tx);padding:11px;margin:6px 0}
+textarea{min-height:95px;resize:vertical}
+.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+.chip{border:1px solid var(--bd);background:#0b1930;color:var(--tx);border-radius:999px;padding:7px 11px;font-size:12px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.agent{position:relative;text-align:center;background:linear-gradient(145deg,#142542,#0b1730);border:1px solid var(--bd);border-radius:16px;padding:12px 8px;cursor:pointer;transition:.2s}
+.agent:hover{transform:translateY(-3px);border-color:#617da9}
+.agent.active{border-color:var(--gold);box-shadow:0 0 0 2px #e8b84c30}
+.agent.done{border-color:var(--green)}
+.agent.disabled{opacity:.38}
+.avatar{width:60px;height:60px;margin:0 auto 8px;border-radius:17px;background:linear-gradient(145deg,#254c80,#101c34);display:grid;place-items:center;font-size:31px;box-shadow:inset 0 0 0 1px #ffffff12}
+.agent strong{display:block;font-size:13px}.agent small{color:var(--mut);font-size:11px}
+.plug{position:absolute;top:6px;left:7px;font-size:14px}
+.progress{height:5px;border-radius:8px;background:#263753;overflow:hidden;margin-top:9px}
+.progress i{height:100%;display:block;width:0;background:linear-gradient(90deg,var(--green),var(--gold));transition:width .2s}
+@keyframes pulse{50%{transform:translateY(-3px)}}.agent.active .avatar{animation:pulse .55s infinite}
+.log{max-height:190px;overflow:auto;font-size:13px}.log div{border-bottom:1px dashed var(--bd);padding:5px 0}
+.output{white-space:pre-wrap;background:#081327;border-radius:12px;padding:12px;font-size:13px;margin-top:10px}
+.visual{display:flex;align-items:center;gap:14px}
+.ceo-avatar{width:92px;height:92px;border-radius:24px;background:linear-gradient(145deg,#e9bf53,#82561e);display:grid;place-items:center;font-size:45px;flex-shrink:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.media-card{background:#0a162a;border:1px solid var(--bd);border-radius:13px;padding:8px}
+.media-card img,.media-card video{width:100%;height:150px;object-fit:cover;border-radius:9px}
+.poster{width:100%;display:block;border-radius:14px;margin-top:10px}
+.poster-card{margin:10px 0}
+.poster-card button{margin-top:8px}
+ul{padding-inline-start:22px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:20px}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.about-item{background:#0a172c;border:1px solid var(--bd);border-radius:15px;padding:13px}
+.about-item .emoji{font-size:25px}
+@media(max-width:540px){.wrap{padding:11px}.hero{padding:20px}.stat{min-width:calc(33% - 8px);flex:1}.visual{align-items:flex-start}.ceo-avatar{width:70px;height:70px;border-radius:18px;font-size:35px}}
 </style>
 </head>
 <body>
-<div class="w">
-<h1>🏢 فريقك: ١٥ وكيل ذكاء اصطناعي</h1>
-<div style="color:var(--mut);font-size:13px;margin-bottom:10px">أنت تكلّم الـCEO فقط، وهو يوزّع المهام على الفريق.</div>
-<div class="tabs" id="tabs"></div>
-
-<div id="p-office">
+<div class="wrap">
+<header>
+ <div class="brand"><div class="logo">🤖</div><div><h1>فريقك — 15 وكيل ذكاء اصطناعي</h1><small>مكتب التسويق الرقمي • DXN</small></div></div>
+ <div class="header-actions"><button class="btn" id="themeBtn">☀️</button></div>
+</header>
+<section class="hero">
+ <h2>فريق ذكي، يعمل معك من الفكرة إلى التنفيذ</h2>
+ <p>أرسل مهمة إلى المدير التنفيذي، وشاهد توزيع العمل بين الوكلاء، ثم استخدم التقرير لإعداد محتواك وحملاتك.</p>
+ <div class="hero-stats"><div class="stat"><b>15</b><span>وكيل متخصص</span></div><div class="stat"><b>6</b><span>أقسام عمل</span></div><div class="stat"><b>24/7</b><span>واجهة جاهزة للاستخدام</span></div></div>
+</section>
+<div class="nav" id="nav"></div>
+<section id="office" class="page active">
  <div class="card">
-  <h2>📝 أعطِ الـCEO مهمة</h2>
-  <textarea id="task" placeholder="مثال: أطلق حملة لمنتج DXN هذا الأسبوع"></textarea>
-  <div id="chips"></div>
-  <div style="margin-top:8px"><button class="btn" id="go">أرسل للـCEO</button> <button class="btn" id="st" style="background:#d64545">إيقاف</button> <div style="font-size:12px;color:var(--mut);margin-top:8px">اضغط 🔌 على أي وكيل لتشغيله أو إيقافه</div></div>
+  <h2>📝 أعطِ المدير التنفيذي مهمة</h2>
+  <textarea id="task" placeholder="مثال: جهّز حملة تعريفية لمنتج DXN لمدة أسبوع"></textarea>
+  <div class="chips" id="chips"></div>
+  <div class="row"><button class="btn primary" id="go">ابدأ توزيع المهمة</button><button class="btn danger" id="stop">إيقاف المهمة</button></div>
+  <p class="sub">ملاحظة: النتائج الحالية تجريبية ومبنية على قوالب داخل الصفحة، وليست اتصالًا مباشرًا بنموذج ذكاء اصطناعي.</p>
  </div>
  <div class="card">
-  <div class="ceo"><div class="ag" id="ceo" style="width:130px"><div class="av">👔</div>CEO<small id="ceos">جاهز</small></div></div>
-  <div class="grid" id="grid"></div>
+  <div class="visual"><div class="ceo-avatar">👔</div><div><h2>CEO — المدير التنفيذي</h2><div class="sub" id="ceoState">جاهز لاستلام المهمة</div></div></div>
+  <h2 style="margin-top:16px">👥 فريق الوكلاء</h2><div class="grid" id="agents"></div>
  </div>
- <div class="card"><h2>📡 مباشر</h2><div class="log" id="log"><div>المكتب جاهز. اكتب مهمة وأرسلها.</div></div></div>
- <div class="card" id="outc" style="display:none"><h2 id="outt"></h2><div class="out" id="outx"></div><button class="btn" id="cp" style="margin-top:8px">نسخ</button></div>
+ <div class="card"><h2>📡 سجل العمل المباشر</h2><div class="log" id="log"><div>المكتب جاهز. أدخل مهمة لبدء العمل.</div></div></div>
+ <div class="card" id="reportCard" style="display:none"><h2 id="reportTitle">📋 التقرير النهائي</h2><div class="output" id="report"></div><div class="row" style="margin-top:9px"><button class="btn" id="copyReport">نسخ التقرير</button></div></div>
+</section>
+<section id="meet" class="page">
+ <div class="card"><h2>🪑 غرفة الاجتماع</h2><div class="ceo-avatar" style="margin:12px auto">👔</div><p id="meetingState" style="text-align:center">اضغط لبدء اجتماع الفريق</p><button class="btn primary" id="meetingBtn">ابدأ الاجتماع</button><div class="output" id="meetingSummary" style="display:none"></div></div>
+</section>
+<section id="tasks" class="page"><div class="card"><h2>✅ مهام اليوم</h2><ul id="taskList"><li class="sub">لا توجد مهام منجزة بعد.</li></ul></div></section>
+<section id="posters" class="page">
+ <div class="card"><h2>🎨 صانع بوسترات الحالات</h2><p class="sub">اختر صورة أو أكثر من جهازك. تُصنع البوسترات داخل المتصفح ويمكن حفظها أو مشاركتها.</p>
+ <input type="file" id="posterFiles" accept="image/*" multiple><input type="text" id="posterTitle" placeholder="عنوان البوستر (اختياري)"><input type="tel" id="posterPhone" value="+22248436080" placeholder="رقم واتساب"><select id="posterTheme"><option value="0">أخضر DXN</option><option value="1">ذهبي فاخر</option><option value="2">أزرق داكن</option></select><button class="btn gold" id="makePosters">أنشئ البوسترات</button><div id="posterGallery"></div></div>
+</section>
+<section id="plan" class="page">
+ <div class="card"><h2>🗓️ خطة النشر الأسبوعية</h2><div id="weeklyPlan"></div></div>
+ <div class="card"><h2>🔗 أدوات الجدولة</h2><div class="row"><a class="btn primary" href="https://business.facebook.com/latest/" target="_blank" rel="noopener">Meta Business Suite</a><a class="btn primary" href="https://www.tiktok.com/tiktokstudio/upload" target="_blank" rel="noopener">TikTok Studio</a></div><p class="sub">تذكير: علّم المهام المنجزة في الخطة بعد النشر.</p></div>
+</section>
+<section id="publish" class="page">
+ <div class="card"><h2>🖼️ معرض الصور والفيديو</h2><p class="sub">أضف ملفات من هاتفك لاستخدامها في محتوى المنشورات. الملفات تبقى في هذه الصفحة أثناء فتحها.</p><input type="file" id="mediaFiles" accept="image/*,video/*" multiple><div class="gallery" id="mediaGallery"></div></div>
+ <div class="card"><h2>✍️ نص المنشور</h2><textarea id="caption" placeholder="اكتب نص المنشور هنا، أو انسخ مخرجات الفريق"></textarea><h2 style="margin-top:12px">📤 فتح منصات النشر</h2><div class="row"><a class="btn primary" id="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">💬 واتساب</a><a class="btn" id="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener">📘 فيسبوك</a><a class="btn" id="tiktok" href="https://www.tiktok.com/upload" target="_blank" rel="noopener">🎵 تيك توك</a></div><p class="sub" id="publishHint">عند فتح فيسبوك أو تيك توك يتم نسخ النص؛ أرفق الصور أو الفيديو يدويًا في التطبيق.</p></div>
+ <div class="card"><h2>🗓️ جدولة تذكير النشر</h2><select id="platform"><option>واتساب</option><option>فيسبوك</option><option>تيك توك</option></select><input type="datetime-local" id="publishDate"><button class="btn primary" id="addSchedule">أضف إلى الجدول</button><ul id="scheduleList"></ul></div>
+</section>
+<section id="about" class="page">
+ <div class="card"><h2>ℹ️ من نحن</h2><p>نحن فريق رقمي متكامل يضم 15 وكيلًا متخصصًا في أدوار التسويق، صناعة المحتوى، التصميم، النشر، المبيعات، خدمة العملاء، ومراجعة الجودة. يعمل الفريق ضمن لوحة واحدة بإدارة المدير التنفيذي، بهدف تحويل الأفكار إلى خطط ومخرجات منظمة.</p>
+ <div class="about-grid">
+ <div class="about-item"><div class="emoji">🎯</div><b>رسالتنا</b><p class="sub">تسهيل العمل التسويقي، وتحويل الأهداف إلى مهام واضحة ومحتوى قابل للتطبيق.</p></div>
+ <div class="about-item"><div class="emoji">🌟</div><b>رؤيتنا</b><p class="sub">تطوير فريق متعلم ومتجدد، يواكب أدوات التقنية ويعمل بروح التعاون والابتكار.</p></div>
+ <div class="about-item"><div class="emoji">🤝</div><b>قيمنا</b><p class="sub">الوضوح، الإبداع، التعاون، احترام العميل، والمراجعة قبل النشر.</p></div>
+ <div class="about-item"><div class="emoji">🌿</div><b>مجالنا</b><p class="sub">دعم محتوى DXN والتسويق الرقمي وبناء العلاقات والتواصل مع المهتمين، دون مبالغة في ادعاءات المنتجات.</p></div>
+ </div></div>
+ <div class="card"><h2>👤 قيادة الفريق</h2><div class="visual"><div class="ceo-avatar">👔</div><div><b>المدير التنفيذي CEO</b><p class="sub">يستقبل المهمة، يحدد الأدوار، ويتابع تسليم نتائج الوكلاء.</p></div></div></div>
+</section>
+<section id="growth" class="page"><div class="card"><h2>📈 تطوير الفريق</h2><div id="levels"></div></div><div class="card"><h2>🎯 أهداف التطوير</h2><ul><li>توسيع بنك الأفكار والمنشورات.</li><li>تحسين صياغة الدعوات والرسائل.</li><li>مراجعة النتائج وتطوير قوالب الفريق.</li></ul></div></section>
+<footer>فريقك • لوحة إدارة التسويق الذكية — نموذج واجهة تجريبية</footer>
 </div>
-
-<div id="p-meet" style="display:none">
- <div class="card"><h2>🪑 غرفة الاجتماع</h2>
-  <div class="tbl" id="tbl"><div class="t" id="tt">اضغط «ابدأ الاجتماع»</div></div>
-  <button class="btn" id="mt">ابدأ الاجتماع</button>
-  <div class="out" id="mo" style="display:none"></div>
- </div>
-</div>
-
-<div id="p-tasks" style="display:none">
- <div class="card"><h2>✅ مهام اليوم</h2><ul id="tl"><li style="color:var(--mut)">لا توجد مهام بعد.</li></ul></div>
-</div>
-
-<div id="p-post" style="display:none"><div class="card"><h2>🎨 صانع بوسترات الحالات</h2>
-<input type="file" id="pf" accept="image/*" multiple>
-<input id="ph" class="fi" placeholder="العنوان (اتركه فارغاً لعناوين جذابة تلقائية)">
-<input id="pn" class="fi" value="+22248436080" placeholder="رقم واتساب">
-<select id="pt"><option value="0">أخضر</option><option value="1">ذهبي</option><option value="2">أزرق داكن</option></select>
-<button class="btn" id="pb">اصنع البوسترات</button>
-<div style="font-size:12px;color:var(--mut);margin-top:6px">اختر صور المنتجات من هاتفك، ثم «مشاركة» واختر واتساب ← حالتي.</div></div><div id="pgal"></div></div>
-<div id="p-plan" style="display:none"><div class="card"><h2>🗓️ خطة النشر الأسبوعية</h2><div id="pln"></div></div>
-<div class="card"><h2>🔗 أدوات الجدولة المجانية</h2><div class="pr"><a class="btn" target="_blank" rel="noopener" href="https://business.facebook.com/latest/">Meta Business Suite</a><a class="btn" target="_blank" rel="noopener" href="https://www.tiktok.com/tiktokstudio/upload">TikTok Studio</a></div>
-<div style="font-size:12px;color:var(--mut);margin-top:6px">جدول فيسبوك وتيك توك من هناك ثم علّم ✅ هنا. للإعلان: اختر أفضل منشور واضغط «تعزيز» في Meta Business Suite.</div></div></div>
-<div id="p-pub" style="display:none"><div class="card"><h2>🖼️ الصور والفيديوهات</h2><input type="file" id="mf" accept="image/*,video/*" multiple><div class="mg" id="mg"></div></div><div class="card"><h2>✍️ نص المنشور</h2><textarea id="cap" placeholder="يظهر هنا نص الفريق بعد كل مهمة، أو اكتب نصك"></textarea><h2 style="margin-top:10px">📤 انشر على</h2><div class="pr"><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/">💬 واتساب</a><a class="btn" id="fb" target="_blank" rel="noopener" href="https://www.facebook.com/">📘 فيسبوك</a><a class="btn" id="tk" target="_blank" rel="noopener" href="https://www.tiktok.com/upload">🎵 تيك توك</a></div><div id="pm" style="font-size:12px;color:var(--mut);margin-top:6px">واتساب يفتح والنص جاهز. فيسبوك وتيك توك: ننسخ النص، ثم الصقه وأرفق الصور والفيديو من جهازك.</div></div><div class="card"><h2>🗓️ جدول النشر</h2><select id="ps"><option>واتساب</option><option>فيسبوك</option><option>تيك توك</option></select><input type="datetime-local" id="pd"> <button class="btn" id="pa">أضف</button><ul id="pq"></ul></div></div>
-<div id="p-grow" style="display:none">
- <div class="card"><h2>📈 تطوير الفريق</h2><div id="lvs"></div></div>
- <div class="card"><h2>🎯 خطة الأسبوع القادم</h2><ul><li>٣ مقاطع فيديو إضافية</li><li>تحسين الهوكات لتكون أقصر</li><li>إضافة مهارة جديدة لوكيل المونتاج</li></ul></div>
-</div>
-</div>
-
 <script>
-var A=[
-["📊","محلل السوق","الاستراتيجية",function(t){return "تحليل: الفئة المستهدفة، المنافسون، أفضل وقت للنشر لـ«"+t+"»."}],
-["🧭","مخطط الحملة","الاستراتيجية",function(t){return "خطة ٧ أيام لـ«"+t+"»: اليوم ١ تشويق، ٢-٥ محتوى، ٦ عرض، ٧ متابعة."}],
-["✍️","كاتب النصوص","المحتوى",function(t){return "نص: «تعبت من نفس الروتين؟ جرّب جديداً. "+t+" — اطلب الآن!»"}],
-["🪝","صانع الهوكات","المحتوى",function(t){return "هوك ١: «لا تشتري قبل أن تشاهد هذا!»\nهوك ٢: «سر "+t+" في ٣ ثوانٍ»"}],
-["📝","كاتب السيناريو","المحتوى",function(t){return "سيناريو ٣٠ ثانية: مشكلة ← حل ← دليل ← دعوة للتواصل واتساب."}],
-["🎨","المصمم","التصميم",function(t){return "تصميم: غلاف + ٣ بوسترات بألوان خضراء/ذهبية لـ«"+t+"»."}],
-["🖼️","منسق الصور","التصميم",function(t){return "اختيار صور المنتج وترتيبها في كاروسيل من ٥ شرائح."}],
-["🎬","المونتير","المونتاج",function(t){return "مونتاج: قص سريع كل ٢ ثانية + ترجمة عربية + موسيقى هادئة."}],
-["📱","مدير النشر","النشر",function(t){return "جدول النشر: تيك توك ٨م، فيسبوك ٩م، واتساب ستاتوس ١٠م."}],
-["🔖","خبير الوسوم","النشر",function(t){return "#DXN #صحة #تسويق_بالمحتوى #موريتانيا"}],
-["💬","مندوب المبيعات","المبيعات",function(t){return "رد جاهز: «أهلاً! "+t+" متوفر الآن، أرسل اسمك لأحجز لك.»"}],
-["📞","خدمة العملاء","المبيعات",function(t){return "أسئلة شائعة: السعر، التوصيل، طريقة الاستعمال — ٣ ردود جاهزة."}],
-["📋","متابع الطلبات","المبيعات",function(t){return "قائمة متابعة: العملاء المهتمون + موعد التواصل القادم."}],
-["🔍","المراجع","الجودة",function(t){return "مراجعة: لا مبالغة في الادعاءات الصحية، النص واضح ومناسب."}],
-["📈","محلل الأداء","الجودة",function(t){return "مؤشرات المتابعة: مشاهدات، رسائل واتساب، نسبة التحويل."}]];
-var XP=A.map(function(){return 20}),res={},tasks=[],$=function(i){return document.getElementById(i)};
-var tabs=[["office","🏢 المكتب"],["meet","🪑 الاجتماع"],["tasks","✅ المهام"],["post","🎨 البوسترات"],["plan","🗓️ الخطة"],["pub","📤 النشر"],["grow","📈 التطوير"]];
-tabs.forEach(function(t,i){var b=document.createElement("button");b.textContent=t[1];if(!i)b.className="on";b.onclick=function(){tabs.forEach(function(x,j){$("p-"+x[0]).style.display=x[0]==t[0]?"":"none";$("tabs").children[j].className=x[0]==t[0]?"on":""});if(t[0]=="grow")lv()};$("tabs").appendChild(b)});
-["أطلق حملة لمنتج DXN هذا الأسبوع","اكتب ٥ منشورات عن فوائد الأعشاب","جهّز ردود جاهزة للعملاء"].forEach(function(s){var c=document.createElement("span");c.className="chip";c.textContent=s;c.onclick=function(){$("task").value=s};$("chips").appendChild(c)});
-A.forEach(function(a,i){var d=document.createElement("div");d.className="ag";d.id="a"+i;d.innerHTML='<div class="av">'+a[0]+'</div>'+a[1]+'<small>'+a[2]+'</small><div class="bar"><i></i></div><span class="pw">🔌</span>';d.querySelector(".pw").onclick=function(e){e.stopPropagation();off[i]=!off[i];d.className="ag"+(off[i]?" off":"")};d.onclick=function(){show(i)};$("grid").appendChild(d)});
-function log(m){var d=document.createElement("div");d.textContent=m;$("log").prepend(d)}
-function show(i){var t=res[i];if(!t)return;$("outc").style.display="";$("outt").textContent=A[i][0]+" "+A[i][1];$("outx").textContent=t}
-var busy=false,stop=false,off={};$("st").onclick=function(){if(busy){stop=true;busy=false;$("ceos").textContent="متوقف";log("⛔ تم إيقاف المهمة")}};
-$("go").onclick=function(){
- var t=$("task").value.trim();if(!t||busy)return;busy=true;stop=false;res={};
- A.forEach(function(a,i){$("a"+i).className="ag"+(off[i]?" off":"");$("a"+i).querySelector("i").style.width="0"});
- $("ceos").textContent="يفكّر...";log("👔 الـCEO استلم: «"+t+"»");
- setTimeout(function(){$("ceos").textContent="يوزّع المهام";log("👔 توزيع الأدوار على ١٤ وكيلاً");
-  A.forEach(function(a,i){setTimeout(function(){
-   if(stop||off[i])return;var el=$("a"+i);el.className="ag work";log(a[0]+" "+a[1]+" بدأ العمل");
-   var p=0,iv=setInterval(function(){if(stop){clearInterval(iv);el.className="ag";return}p+=25;el.querySelector("i").style.width=p+"%";
-    if(p>=100){clearInterval(iv);el.className="ag done";res[i]=a[3](t);XP[i]+=8;log("✅ "+a[1]+" أنهى مهمته");
-     if(Object.keys(res).length==A.filter(function(x,k){return !off[k]}).length){fin(t)}}},260)},i*350)})},900)};
-function fin(t){
- $("ceos").textContent="اكتمل ✅";log("👔 الـCEO: كل الفريق أنهى، جاهز للتسليم");
- tasks.push(t);$("tl").innerHTML=tasks.map(function(x){return "<li>"+x.replace(/</g,"&lt;")+" — ✅ منجزة</li>"}).join("");
- var s="📌 تقرير الـCEO\nالمهمة: "+t+"\n\n"+A.map(function(a,i){return a[0]+" "+a[1]+":\n"+res[i]}).join("\n\n");
- $("outc").style.display="";$("outt").textContent="📌 التقرير النهائي";$("outx").textContent=s;busy=false;$("cap").value=((res[2]||t)+"\n"+(res[9]||"")).trim()}
-$("cp").onclick=function(){try{navigator.clipboard.writeText($("outx").textContent);$("cp").textContent="تم النسخ ✓"}catch(e){$("cp").textContent="حدد النص وانسخه"}setTimeout(function(){$("cp").textContent="نسخ"},1500)};
-$("mt").onclick=function(){
- var n=A.length+1,h="";$("tbl").querySelectorAll(".s").forEach(function(e){e.remove()});
- for(var i=0;i<n;i++){var an=2*Math.PI*i/n,s=document.createElement("div");s.className="s";s.textContent=i?A[i-1][0]:"👔";s.style.left=(130+115*Math.sin(an))+"px";s.style.top=(130-115*Math.cos(an))+"px";$("tbl").appendChild(s)}
- $("tt").textContent="الاجتماع جارٍ...";
- setTimeout(function(){$("tt").textContent="انتهى الاجتماع";var m=$("mo");m.style.display="";
-  m.textContent="📋 ملخص اليوم\n"+(tasks.length?"المنجز:\n- "+tasks.join("\n- "):"لا مهام منجزة بعد.")+"\n\nالمشاكل: لا شيء عاجل.\nالخطة: مراجعة الأداء، ثم مهمة جديدة غداً صباحاً."},1200)};
-var media=[],Q=[];
-$("mf").onchange=function(e){Array.prototype.forEach.call(e.target.files,function(f){var r=new FileReader();r.onload=function(){media.push({u:r.result,v:f.type.indexOf("video")==0});rm()};r.readAsDataURL(f)});e.target.value=""};
-function rm(){$("mg").innerHTML=media.map(function(m,i){return '<div class="mi">'+(m.v?'<video src="'+m.u+'" muted playsinline></video>':'<img src="'+m.u+'">')+'<b data-i="'+i+'">✕</b></div>'}).join("")}
-$("mg").onclick=function(e){var i=e.target.getAttribute("data-i");if(i!==null){media.splice(+i,1);rm()}};
-function cpy(){var t=$("cap").value;try{navigator.clipboard.writeText(t)}catch(e){}$("pm").textContent="✓ تم نسخ النص. الصقه في التطبيق وأرفق الملفات."}
-$("wa").onclick=function(){this.href="https://wa.me/?text="+encodeURIComponent($("cap").value)};
-$("fb").onclick=cpy;$("tk").onclick=cpy;
-$("pa").onclick=function(){Q.push({p:$("ps").value,d:$("pd").value,x:$("cap").value.slice(0,40),k:false});rq()};
-function rq(){$("pq").innerHTML=Q.map(function(q,i){return '<li><input type="checkbox" data-i="'+i+'"'+(q.k?' checked':'')+'> '+q.p+' — '+(q.d||'بدون موعد').replace('T',' ')+' — '+q.x.replace(/</g,'&lt;')+(q.k?' ✅':'')+'</li>'}).join("")}
-$("pq").onchange=function(e){Q[+e.target.getAttribute("data-i")].k=e.target.checked;rq()};
-var PI=[],HL=["اكتشف الفرق من أول استعمال","صحتك أغلى ما تملك","طبيعي وبثقة عالمية","جرّبه اليوم","عرض اليوم — الكمية محدودة","اطلب الآن واستلم بسرعة"],TP=[["#0e9f6e","#064e3b","#fff"],["#f5a623","#7a4a00","#fff"],["#1e3a8a","#0b1020","#fff"]];
-$("pf").onchange=function(e){PI=[];var fs=Array.prototype.slice.call(e.target.files),n=0;fs.forEach(function(f,k){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){PI[k]=im;if(++n==fs.length)$("pb").textContent="اصنع "+fs.length+" بوستر"};im.src=r.result};r.readAsDataURL(f)})};
-function wrap(c,t,x,y,w,lh){var ws=t.split(" "),l="";ws.forEach(function(s){var z=l?l+" "+s:s;if(c.measureText(z).width>w&&l){c.fillText(l,x,y);l=s;y+=lh}else l=z});c.fillText(l,x,y)}
-function mk(im,txt,ti,num){var W=720,H=1280,c=document.createElement("canvas");c.width=W;c.height=H;var x=c.getContext("2d"),p=TP[ti],g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,p[0]);g.addColorStop(1,p[1]);x.fillStyle=g;x.fillRect(0,0,W,H);
-var bx=50,by=190,bw=620,bh=700,s=Math.max(bw/im.width,bh/im.height),dw=im.width*s,dh=im.height*s;
-x.save();x.beginPath();if(x.roundRect)x.roundRect(bx,by,bw,bh,36);else x.rect(bx,by,bw,bh);x.clip();x.drawImage(im,bx+(bw-dw)/2,by+(bh-dh)/2,dw,dh);x.restore();
-x.direction="rtl";x.textAlign="center";x.fillStyle=p[2];x.font="bold 46px Tahoma,Arial,sans-serif";wrap(x,txt,W/2,100,620,58);
-x.font="bold 40px Tahoma,Arial,sans-serif";x.fillText("🌿 DXN — منتجات طبيعية",W/2,985);
-x.fillStyle="#fff";x.beginPath();if(x.roundRect)x.roundRect(90,1040,540,90,45);else x.rect(90,1040,540,90);x.fill();x.fillStyle=p[1];x.font="bold 32px Tahoma,Arial,sans-serif";x.fillText("اطلب الآن 💬 "+num,W/2,1098);return c}
-$("pb").onclick=function(){var g=$("pgal");g.innerHTML="";PI.forEach(function(im,i){if(!im)return;var h=$("ph").value.trim()||HL[i%HL.length],c=mk(im,h,+$("pt").value,$("pn").value);c.style.cssText="width:100%;border-radius:12px";var d=document.createElement("div");d.className="card";d.appendChild(c);var b=document.createElement("button");b.className="btn";b.style.marginTop="8px";b.textContent="📤 مشاركة / حفظ";b.onclick=function(){c.toBlob(function(bl){var f=new File([bl],"dxn-status-"+(i+1)+".png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:h}).catch(function(){})}else{var a=document.createElement("a");a.href=URL.createObjectURL(bl);a.download=f.name;a.click()}})};d.appendChild(b);g.appendChild(d)})};
-var D=["السبت","الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة"],TH=["منتج اليوم","تجربة عميل","فائدة صحية","عرض خاص","سؤال وجواب","وراء الكواليس","انضم للفريق"],PK={},PR=[["💬 حالة واتساب","٩ ص + ٨ م","صورة بوستر"],["📘 فيسبوك","٧ م","فيديو قصير أو صورة"],["🎵 تيك توك","٨ م","فيديو ١٥-٣٠ ثانية"]];
-function rp(){$("pln").innerHTML=D.map(function(d,i){return '<div style="margin-bottom:10px"><b>'+d+' — '+TH[i]+'</b>'+PR.map(function(r,j){var k=i+"-"+j;return '<div><input type="checkbox" data-k="'+k+'"'+(PK[k]?' checked':'')+'> '+r[0]+' — '+r[1]+' — '+r[2]+(PK[k]?' ✅':'')+'</div>'}).join("")+'</div>'}).join("")}
-$("pln").onchange=function(e){PK[e.target.getAttribute("data-k")]=e.target.checked;rp()};rp();
-function lv(){$("lvs").innerHTML=A.map(function(a,i){var l=Math.floor(XP[i]/30)+1;return '<div class="lv"><span style="width:110px">'+a[0]+" "+a[1]+'</span><div class="bar"><i style="width:'+Math.min(100,XP[i]%30/30*100)+'%"></i></div><span>م'+l+'</span></div>'}).join("")}
-lv();
+const agents=[
+["📊","محلل السوق","الاستراتيجية",t=>`تحليل أولي: تحديد الجمهور المستهدف، احتياجاته، المنافسين، وزوايا محتوى مناسبة لمهمة «${t}».`],
+["🧭","مخطط الحملة","الاستراتيجية",t=>`خطة ٧ أيام لـ«${t}»: اليوم ١ تشويق، ٢-٣ محتوى توعوي، ٤ قصة، ٥ تفاعل، ٦ عرض، ٧ متابعة وقياس.`],
+["✍️","كاتب النصوص","المحتوى",t=>`نص مقترح: «هل تبحث عن بداية جديدة؟ ${t} — تواصل معنا لمعرفة التفاصيل، وسنساعدك على اختيار الخطوة المناسبة.»`],
+["🪝","صانع الهوكات","المحتوى",t=>`هوك ١: «قبل أن تقرر، اكتشف هذه الفكرة!»\\nهوك ٢: «خطوة صغيرة قد تفتح لك بابًا جديدًا…»\\nهوك ٣: «هل فكرت في ${t}؟»`],
+["📝","كاتب السيناريو","المحتوى",t=>`سيناريو فيديو ٣٠ ثانية: سؤال جذاب (٣ ثوانٍ) ← المشكلة/الاحتياج (٧ ثوانٍ) ← شرح الفكرة (١٢ ثانية) ← دعوة للتواصل (٨ ثوانٍ).`],
+["🎨","المصمم","التصميم",t=>`اقتراح التصميم: غلاف رئيسي، عنوان مختصر، مساحة واضحة للصورة، ألوان متناسقة (أخضر/ذهبي)، وCTA للتواصل.`],
+["🖼️","منسق الصور","التصميم",t=>`اقتراح: كاروسيل من ٥ شرائح — ١ عنوان، ٢ الفكرة، ٣ التفاصيل، ٤ سؤال تفاعلي، ٥ دعوة للتواصل.`],
+["🎬","المونتير","المونتاج",t=>`خطة مونتاج: فيديو عمودي 9:16، لقطات قصيرة، عناوين عربية واضحة، انتقالات بسيطة، وخاتمة تتضمن دعوة للتواصل.`],
+["📱","مدير النشر","النشر",t=>`اقتراح جدول: حالة واتساب صباحًا ومساءً، فيسبوك مساءً، فيديو تيك توك مساءً. راجع التفاعل لاختيار توقيت أدق.`],
+["🔖","خبير الوسوم","النشر",t=>`وسوم مقترحة: #DXN #موريتانيا #تسويق_رقمي #مشروع #تطوير_الذات #طريقك_نحو_الحرية_المالية`],
+["💬","مندوب المبيعات","المبيعات",t=>`رد ترحيبي: «أهلًا وسهلًا بك 🌿 يسعدنا اهتمامك. أخبرنا ما الذي ترغب في معرفته عن ${t}، وسنرسل لك التفاصيل بكل وضوح.»`],
+["📞","خدمة العملاء","المبيعات",t=>`ردود خدمة العملاء: ١) نرحب باستفسارك. ٢) نوضح السعر والتوفر وطريقة الطلب حسب المعلومات المعتمدة. ٣) إذا لم تتوفر معلومة، نتحقق قبل الإجابة.`],
+["📋","متابع الطلبات","المبيعات",t=>`قائمة متابعة: تسجيل اسم العميل، طلبه، وسيلة التواصل، آخر متابعة، والخطوة التالية. لا ترسل رسائل متكررة دون موافقة العميل.`],
+["🔍","المراجع","الجودة",t=>`مراجعة الجودة: التأكد من وضوح النص، صحة المعلومات، عدم المبالغة بالوعود الصحية أو المالية، وتناسب المحتوى مع المنصة.`],
+["📈","محلل الأداء","الجودة",t=>`مؤشرات الأداء: عدد المشاهدات، التفاعل، حفظ المنشورات، رسائل الاستفسار، النقرات، والطلبات الناتجة. قارن النتائج لتطوير المحتوى.`]
+];
+const sections=[["office","🏢 المكتب"],["meet","🪑 الاجتماع"],["tasks","✅ المهام"],["posters","🎨 البوسترات"],["plan","🗓️ خطة النشر"],["publish","📤 النشر"],["about","ℹ️ من نحن"],["growth","📈 التطوير"]];
+const $=id=>document.getElementById(id);let off={},results={},xp=agents.map(()=>20),taskDone=[],busy=false,stopFlag=false,media=[],schedule=[],planChecks={};
+sections.forEach((s,i)=>{let b=document.createElement("button");b.textContent=s[1];if(!i)b.className="active";b.onclick=()=>{document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));$(s[0]).classList.add("active");document.querySelectorAll(".nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");if(s[0]=="growth")renderLevels()};$("nav").appendChild(b)});
+["جهّز حملة تعريفية لمنتج DXN لمدة أسبوع","اكتب خمسة منشورات تعريفية بأسلوب بسيط","جهّز ردودًا جاهزة للاستفسارات عبر واتساب"].forEach(x=>{let c=document.createElement("button");c.className="chip";c.textContent=x;c.onclick=()=>$("task").value=x;$("chips").appendChild(c)});
+agents.forEach((a,i)=>{let d=document.createElement("div");d.className="agent";d.id="agent"+i;d.innerHTML=`<div class="plug">🔌</div><div class="avatar">${a[0]}</div><strong>${a[1]}</strong><small>${a[2]}</small><div class="progress"><i></i></div>`;d.querySelector(".plug").onclick=e=>{e.stopPropagation();off[i]=!off[i];d.classList.toggle("disabled",off[i])};d.onclick=()=>{if(results[i]){ $("reportCard").style.display="block";$("reportTitle").textContent=a[0]+" "+a[1];$("report").textContent=results[i]}};$("agents").appendChild(d)});
+function log(m){let x=document.createElement("div");x.textContent=m;$("log").prepend(x)}
+$("stop").onclick=()=>{if(busy){stopFlag=true;busy=false;$("ceoState").textContent="تم إيقاف المهمة";log("⛔ تم طلب إيقاف المهمة")}};
+$("go").onclick=()=>{let t=$("task").value.trim();if(!t||busy)return;busy=true;stopFlag=false;results={};let active=agents.filter((a,i)=>!off[i]).length;agents.forEach((a,i)=>{$("agent"+i).className="agent"+(off[i]?" disabled":"");$("agent"+i).querySelector("i").style.width="0"});$("ceoState").textContent="يخطط ويوزع المهمة…";log("👔 المدير التنفيذي استلم: "+t);setTimeout(()=>{if(stopFlag)return;$("ceoState").textContent="تم توزيع المهام على الوكلاء";log("👔 بدأ توزيع الأدوار");agents.forEach((a,i)=>setTimeout(()=>{if(stopFlag||off[i])return;let el=$("agent"+i);el.className="agent active";log(a[0]+" "+a[1]+" بدأ العمل");let p=0,iv=setInterval(()=>{if(stopFlag){clearInterval(iv);el.className="agent";return}p+=25;el.querySelector("i").style.width=p+"%";if(p>=100){clearInterval(iv);el.className="agent done";results[i]=a[3](t);xp[i]+=8;log("✓ "+a[1]+" أكمل");if(Object.keys(results).length===active)finish(t)}},230)},i*300));},750)};
+function finish(t){let report="📋 تقرير المدير التنفيذي\\nالمهمة: "+t+"\\n\\n"+agents.map((a,i)=>results[i]?a[0]+" "+a[1]+":\\n"+results[i]:"").filter(Boolean).join("\\n\\n");$("ceoState").textContent="اكتملت المهمة ✓";log("👔 اكتمل عمل الوكلاء. التقرير جاهز.");$("reportCard").style.display="block";$("reportTitle").textContent="📋 التقرير النهائي";$("report").textContent=report;busy=false;taskDone.push(t);$("taskList").innerHTML=taskDone.map(x=>"<li>"+x.replace(/</g,"&lt;")+" — ✓ مكتملة</li>").join("");$("caption").value=(results[2]||t)+"\\n"+(results[9]||"")}
+$("copyReport").onclick=()=>navigator.clipboard.writeText($("report").textContent).then(()=>{$("copyReport").textContent="تم النسخ ✓";setTimeout(()=> $("copyReport").textContent="نسخ التقرير",1200)}).catch(()=>alert("حدد النص ثم انسخه يدويًا"));
+$("meetingBtn").onclick=()=>{$("meetingState").textContent="الفريق يجتمع…";setTimeout(()=>{$("meetingState").textContent="انتهى الاجتماع";$("meetingSummary").style.display="block";$("meetingSummary").textContent="ملخص الاجتماع\\n"+(taskDone.length?"المهام المنجزة: "+taskDone.join("، "):"لا توجد مهام منجزة حتى الآن.")+"\\n\\nنقاط المراجعة: جودة المحتوى، وضوح دعوة التواصل، متابعة الأداء.\\nالخطوة التالية: اختيار مهمة جديدة ومراجعة النتائج."},1000)};
+let posterImgs=[];$("posterFiles").onchange=e=>{posterImgs=[];Array.from(e.target.files).forEach(f=>{let r=new FileReader();r.onload=()=>posterImgs.push(r.result);r.readAsDataURL(f)})};
+const palette=[["#0e9f6e","#064e3b","#fff"],["#e7b849","#7b4b09","#101827"],["#183a72","#071326","#fff"]],headlines=["اكتشف فكرة جديدة اليوم","خطوة نحو أسلوب حياة أفضل","تعرف على DXN","ابدأ بالتعلم والاستفسار","تواصل معنا لمعرفة التفاصيل"];
+function poster(img,title,phone,color){return new Promise(resolve=>{let c=document.createElement("canvas");c.width=720;c.height=1280;let ctx=c.getContext("2d"),p=palette[color],gr=ctx.createLinearGradient(0,0,0,1280);gr.addColorStop(0,p[0]);gr.addColorStop(1,p[1]);ctx.fillStyle=gr;ctx.fillRect(0,0,720,1280);ctx.fillStyle="#ffffff12";ctx.beginPath();ctx.arc(600,170,280,0,Math.PI*2);ctx.fill();let im=new Image();im.onload=()=>{let x=45,y=195,w=630,h=700,s=Math.max(w/im.width,h/im.height),dw=im.width*s,dh=im.height*s;ctx.save();ctx.beginPath();ctx.roundRect(x,y,w,h,34);ctx.clip();ctx.drawImage(im,x+(w-dw)/2,y+(h-dh)/2,dw,dh);ctx.restore();ctx.direction="rtl";ctx.textAlign="center";ctx.fillStyle=p[2];ctx.font="bold 44px Tahoma";wrapText(ctx,title,360,105,600,58);ctx.font="bold 38px Tahoma";ctx.fillText("🌿 DXN — منتجات ونمط حياة",360,990);ctx.fillStyle="#fff";ctx.beginPath();ctx.roundRect(80,1040,560,100,45);ctx.fill();ctx.fillStyle=p[1];ctx.font="bold 30px Tahoma";ctx.fillText("تواصل معنا 💬 "+phone,360,1100);resolve(c)};im.src=img})}
+function wrapText(ctx,text,x,y,max,line){let words=text.split(" "),str="";words.forEach(w=>{let n=str?str+" "+w:w;if(ctx.measureText(n).width>max&&str){ctx.fillText(str,x,y);str=w;y+=line}else str=n});ctx.fillText(str,x,y)}
+$("makePosters").onclick=async()=>{let gallery=$("posterGallery");gallery.innerHTML="";if(!posterImgs.length){alert("اختر صورة أولًا");return}for(let i=0;i<posterImgs.length;i++){let title=$("posterTitle").value.trim()||headlines[i%headlines.length],c=await poster(posterImgs[i],title,$("posterPhone").value,+$("posterTheme").value);c.className="poster";let box=document.createElement("div");box.className="card poster-card";box.appendChild(c);let b=document.createElement("button");b.className="btn gold";b.textContent="حفظ أو مشاركة";b.onclick=()=>c.toBlob(blob=>{let f=new File([blob],"dxn-poster-"+(i+1)+".png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:title}).catch(()=>{});else{let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=f.name;a.click()}});box.appendChild(b);gallery.appendChild(box)}};
+$("mediaFiles").onchange=e=>Array.from(e.target.files).forEach(f=>{let url=URL.createObjectURL(f),v=f.type.startsWith("video/"),box=document.createElement("div");box.className="media-card";box.innerHTML=v?`<video controls src="${url}"></video>`:`<img src="${url}" alt="صورة مرفوعة">`;box.insertAdjacentHTML("beforeend",`<div class="sub">${f.name}</div>`);$("mediaGallery").appendChild(box)});
+function copyCaption(){navigator.clipboard.writeText($("caption").value).catch(()=>{});$("publishHint").textContent="✓ تم نسخ النص. الصقه في المنصة وأرفق الملفات من هاتفك."}
+$("whatsapp").onclick=()=>{$("whatsapp").href="https://wa.me/?text="+encodeURIComponent($("caption").value)};
+$("facebook").onclick=copyCaption;$("tiktok").onclick=copyCaption;
+$("addSchedule").onclick=()=>{schedule.push({platform:$("platform").value,date:$("publishDate").value,caption:$("caption").value.slice(0,55),done:false});renderSchedule()};
+function renderSchedule(){$("scheduleList").innerHTML=schedule.map((s,i)=>`<li><input type="checkbox" data-i="${i}" ${s.done?"checked":""}> ${s.platform} — ${(s.date||"بدون موعد").replace("T"," ")} — ${s.caption}${s.done?" ✓":""}</li>`).join("")}
+$("scheduleList").onchange=e=>{let i=e.target.dataset.i;if(i!==undefined){schedule[+i].done=e.target.checked;renderSchedule()}};
+let weekdays=["السبت","الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة"],themes=["منتج/فكرة اليوم","قصة أو تجربة","معلومة توعوية","عرض أو دعوة","سؤال وجواب","خلف الكواليس","دعوة للتواصل"],postTypes=[["💬 حالة واتساب","٩ ص + ٨ م","صورة أو فيديو قصير"],["📘 فيسبوك","٧ م","منشور أو فيديو"],["🎵 تيك توك","٨ م","فيديو ١٥–٣٠ ثانية"]];
+function renderPlan(){$("weeklyPlan").innerHTML=weekdays.map((day,i)=>`<div style="margin-bottom:12px"><b>${day} — ${themes[i]}</b>${postTypes.map((p,j)=>{let k=i+"-"+j;return `<div><label><input type="checkbox" data-plan="${k}" ${planChecks[k]?"checked":""}> ${p[0]} — ${p[1]} — ${p[2]}${planChecks[k]?" ✓":""}</label></div>`}).join("")}</div>`).join("")}
+$("weeklyPlan").onchange=e=>{let k=e.target.dataset.plan;if(k){planChecks[k]=e.target.checked;renderPlan()}};renderPlan();
+function renderLevels(){$("levels").innerHTML=agents.map((a,i)=>{let level=Math.floor(xp[i]/30)+1,percent=(xp[i]%30)/30*100;return `<div style="display:flex;gap:8px;align-items:center;margin:9px 0"><span style="width:130px;font-size:12px">${a[0]} ${a[1]}</span><div class="progress" style="flex:1"><i style="width:${percent}%"></i></div><span class="sub">م${level}</span></div>`}).join("")}
+$("themeBtn").onclick=()=>{document.body.classList.toggle("light");if(document.body.classList.contains("light")){document.documentElement.style.setProperty("--bg","#f1f4fa");document.documentElement.style.setProperty("--card","#fff");document.documentElement.style.setProperty("--card2","#f4f6fb");document.documentElement.style.setProperty("--tx","#14213d");document.documentElement.style.setProperty("--mut","#667");document.documentElement.style.setProperty("--bd","#dde3ee");$("themeBtn").textContent="🌙"}else{["--bg","--card","--card2","--tx","--mut","--bd"].forEach((x,i)=>document.documentElement.style.removeProperty(x));$("themeBtn").textContent="☀️"}};
+renderLevels();
 </script>
 </body>
 </html>
